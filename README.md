@@ -1,14 +1,14 @@
 # ☕ Coffee Shop Management System
 
-A modern and responsive **Coffee Shop Management System** developed using **HTML, CSS, JavaScript, Node.js, and Express.js**. This project provides an interactive platform for customers to explore the menu, place orders, and enjoy a seamless online coffee ordering experience.
+A modern and responsive **Coffee Shop Management System** developed using **HTML, CSS, JavaScript, Node.js, and Express.js**. This project provides an interactive platform for customers to browse the menu, place orders, and enjoy a seamless online coffee ordering experience.
 
 ---
 
 ## 🌟 Project Overview
 
-The Coffee Shop Management System is designed to simplify the online coffee ordering process with an attractive user interface and efficient backend functionality. It allows users to browse coffee items, place orders, and interact with a responsive web application.
+The **Coffee Shop Management System** is a responsive web application designed to simplify the coffee ordering process. It allows customers to explore the menu, place orders, and experience a clean, modern user interface.
 
-This project demonstrates practical implementation of frontend and backend web technologies while following a clean and user-friendly design.
+This project demonstrates practical implementation of frontend and backend web development using HTML, CSS, JavaScript, Node.js, and Express.js.
 
 ---
 
@@ -17,10 +17,10 @@ This project demonstrates practical implementation of frontend and backend web t
 - ☕ Interactive Coffee Menu
 - 🛒 Online Order Placement
 - 📋 Responsive Order Form
-- 📱 Fully Responsive Design
+- 📱 Mobile-Friendly Design
 - 🎨 Modern User Interface
 - ⚡ Fast and Lightweight
-- 🌐 Node.js & Express Backend
+- 🌐 Node.js & Express.js Backend
 - 📂 Organized Project Structure
 - 💻 Easy Deployment
 
@@ -30,7 +30,7 @@ This project demonstrates practical implementation of frontend and backend web t
 
 | Technology | Purpose |
 |------------|---------|
-| HTML5 | Web Page Structure |
+| HTML5 | Structure |
 | CSS3 | Styling & Responsive Design |
 | JavaScript | Client-side Functionality |
 | Node.js | Backend Runtime |
@@ -44,6 +44,7 @@ This project demonstrates practical implementation of frontend and backend web t
 Coffee-Shop-Management-System/
 │
 ├── images/
+├── screenshots/
 ├── index.html
 ├── order.html
 ├── Style.css
@@ -59,31 +60,31 @@ Coffee-Shop-Management-System/
 
 ## 🚀 Installation
 
-### 1️⃣ Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/balazzx/Coffee-Shop-Management-System.git
 ```
 
-### 2️⃣ Navigate to the Project
+### 2. Navigate to the Project Folder
 
 ```bash
 cd Coffee-Shop-Management-System
 ```
 
-### 3️⃣ Install Dependencies
+### 3. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 4️⃣ Start the Server
+### 4. Start the Server
 
 ```bash
 node server.js
 ```
 
-### 5️⃣ Open in Browser
+### 5. Open in Your Browser
 
 ```
 http://localhost:3000
@@ -93,39 +94,45 @@ http://localhost:3000
 
 ## 📸 Screenshots
 
-## 📸 Screenshots
-
 ### 🏠 Home Page
+
 ![Home Page](screenshots/Home.png)
 
 ### ℹ️ About Us
+
 ![About Us](screenshots/AboutUs.png)
 
 ### ☕ Menu
+
 ![Menu](screenshots/Menu.png)
 
 ### ⭐ Customer Reviews
+
 ![Reviews](screenshots/Reviews.png)
 
 ### 🖼️ Gallery
+
 ![Gallery](screenshots/Gallery.png)
 
 ### 📞 Contact Us
+
 ![Contact Us](screenshots/ContactUs.png)
 
 ---
 
 ## 🎯 Learning Outcomes
 
-This project helped me gain practical experience in:
+Through this project, I gained practical experience in:
 
 - Responsive Web Design
 - HTML5 & CSS3
-- JavaScript DOM Manipulation
+- JavaScript
+- DOM Manipulation
 - Node.js Development
 - Express.js Routing
 - Client-Server Architecture
-- Project Structure & Deployment
+- Project Organization
+- Backend Integration
 
 ---
 
@@ -138,7 +145,7 @@ This project helped me gain practical experience in:
 - ⭐ Customer Reviews & Ratings
 - 📊 Admin Dashboard
 - 📈 Sales Analytics
-- 📧 Email Order Confirmation
+- 📧 Email Notifications
 
 ---
 
@@ -172,4 +179,8 @@ It motivates me to build and share more projects.
 
 ---
 
-### Thank you for visiting this repository! ☕🚀
+## 🙏 Thank You
+
+Thank you for visiting this repository.
+
+**Happy Coding! ☕🚀**
