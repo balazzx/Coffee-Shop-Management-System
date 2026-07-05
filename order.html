@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Comforts</title>
+  <link rel="icon" href="images/android-chrome-192x192.png" text="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+<!-- SAME NAVBAR STYLE -->
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <h2 class="logo-text">Daily Comforts</h2>
+    </a>
+
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item"><a href="index.html#menu" class="nav-link">Menu</a></li> 
+      <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- ORDER SECTION (USING SAME CONTACT STYLE) -->
+ <div class="page-content">
+<section class="contact-section">
+  <h2 class="section-title">Order Now</h2>
+  <div class="section-content order-container">
+
+  <!-- MENU SIDE -->
+  <div class="menu-side">
+    <h2>Our Coffee Menu</h2>
+    <br>
+
+    <div class="order-menu">
+
+      <div class="order-card">
+        <img src="images/hot-beverages.png">
+        <h4>Espresso</h4>
+        <p>₹100</p>
+
+        <div class="qty-controls">
+          <button onclick="changeQty('Espresso',100,-1)">-</button>
+          <span id="Espresso-qty">0</span>
+          <button onclick="changeQty('Espresso',100,1)">+</button>
+        </div>
+      </div>
+
+      <div class="order-card">
+        <img src="images/cold-beverages.png">
+        <h4>Cappuccino</h4>
+        <p>₹120</p>
+
+        <div class="qty-controls">
+          <button onclick="changeQty('Cappuccino',120,-1)">-</button>
+          <span id="Cappuccino-qty">0</span>
+          <button onclick="changeQty('Cappuccino',120,1)">+</button>
+        </div>
+      </div>
+
+      <div class="order-card">
+        <img src="images/refreshment.png">
+        <h4>Latte</h4>
+        <p>₹140</p>
+
+        <div class="qty-controls">
+          <button onclick="changeQty('Latte',140,-1)">-</button>
+          <span id="Latte-qty">0</span>
+          <button onclick="changeQty('Latte',140,1)">+</button>
+        </div>
+      </div>
+
+      <div class="order-card">
+        <img src="images/special-combo.png">
+        <h4>Cold Coffee</h4>
+        <p>₹150</p>
+
+        <div class="qty-controls">
+          <button onclick="changeQty('Cold Coffee',150,-1)">-</button>
+          <span id="Cold Coffee-qty">0</span>
+          <button onclick="changeQty('Cold Coffee',150,1)">+</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CART SIDE -->
+  <div class="cart-side">
+
+  <h2>Your Cart 🛒</h2>
+
+  <ul id="cartList" style="margin:15px 0;"></ul>
+
+  <h3>Total: ₹<span id="total">0</span></h3>
+  <br><br>
+  <form id="orderForm" class="contact-form">
+    <input type="text" placeholder="Your Name" required class="form-input">
+    <input type="tel" placeholder="Phone Number" required class="form-input">
+    <textarea placeholder="Delivery Address" required class="form-input"></textarea>
+
+    <button type="submit" class="button submit-button">Place Order</button>
+  </form>
+
+</div>
+</div>
+</div>
+
+<!--Footer Section-->
+    <footer class="footer-section">
+        <div class="section-content">
+            <p class="copyright-text">© 2026 Daily Comforts</p>
+
+            <div class="social-link-list">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+
+            <p class="policy-text">
+                <a href="#" class="policy-link">Privacy policy</a>
+                <span class="separator">•</span>
+                <a href="#" class="policy-link">Refund policy</a>
+
+            </p>
+        </div>
+    </footer>
+
+<script>
+let cart = {};
+
+// CHANGE QUANTITY
+function changeQty(item, price, change) {
+  if (!cart[item]) {
+    cart[item] = { qty: 0, price: price };
+  }
+
+  cart[item].qty += change;
+
+  if (cart[item].qty <= 0) {
+    delete cart[item];
+  }
+
+  updateUI();
+}
+
+// UPDATE UI
+function updateUI() {
+  const cartList = document.getElementById("cartList");
+  const totalEl = document.getElementById("total");
+  const countEl = document.getElementById("itemCount");
+
+  let total = 0;
+  let count = 0;
+
+  cartList.innerHTML = "";
+
+  document.querySelectorAll("[id$='-qty']").forEach(el => el.innerText = 0);
+
+  for (let item in cart) {
+    let qty = cart[item].qty;
+    let price = cart[item].price;
+    let itemTotal = qty * price;
+
+    total += itemTotal;
+    count += qty;
+
+    const safeId = item.replace(/\s+/g, '') + "-qty";
+    const qtyEl = document.getElementById(safeId);
+
+    if (qtyEl) qtyEl.innerText = qty;
+
+    let li = document.createElement("li");
+    li.className = "cart-item";
+
+    li.innerHTML = `
+      <span>${item} x ${qty}</span>
+      <span>
+        ₹${itemTotal} 
+        <button class="remove-btn" onclick="removeItem('${item}')">✖</button>
+      </span>
+    `;
+
+    cartList.appendChild(li);
+  }
+
+  if (Object.keys(cart).length === 0) {
+    cartList.innerHTML = "<p>Cart is empty 🛒</p>";
+  }
+
+  if (totalEl) totalEl.innerText = total;
+  if (countEl) countEl.innerText = count;
+}
+
+// REMOVE ITEM
+function removeItem(item) {
+  delete cart[item];
+  updateUI();
+}
+
+// CLEAR CART
+function clearCart() {
+  cart = {};
+  updateUI();
+}
+
+// WAIT UNTIL PAGE LOADS (🔥 IMPORTANT FIX)
+window.onload = function() {
+
+  document.getElementById("orderForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    if (Object.keys(cart).length === 0) {
+      alert("⚠️ Cart is empty!");
+      return;
+    }
+
+    const data = {
+      name: document.querySelector('input[type="text"]').value,
+      phone: document.querySelector('input[type="tel"]').value,
+      address: document.querySelector('textarea').value,
+      cart: cart,
+      total: parseInt(document.getElementById("total").innerText)
+    };
+
+    console.log("Sending Data:", data); // DEBUG
+
+    try {
+      const res = await fetch("http://127.0.0.1:5000/order", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(data)
+      });
+
+      console.log("Response Status:", res.status); // DEBUG
+
+      const result = await res.json();
+
+      console.log("Response Data:", result); // DEBUG
+
+      if (res.ok) {
+        alert("✅ " + result.message);
+        clearCart();
+        document.getElementById("orderForm").reset();
+      } else {
+        alert("❌ " + result.message);
+      }
+
+    } catch (err) {
+      console.error("ERROR:", err);
+      alert("❌ Cannot connect to backend (check server)");
+    }
+
+  });
+
+};
+</script>
+
+</body>
+</html>
+
