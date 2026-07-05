@@ -93,14 +93,25 @@ http://localhost:3000
 
 ## 📸 Screenshots
 
-> Screenshots will be added soon.
+## 📸 Screenshots
 
-Suggested screenshots:
+### 🏠 Home Page
+![Home Page](screenshots/Home.png)
 
-- 🏠 Home Page
-- ☕ Coffee Menu
-- 🛒 Order Page
-- 📱 Mobile View
+### ℹ️ About Us
+![About Us](screenshots/AboutUs.png)
+
+### ☕ Menu
+![Menu](screenshots/Menu.png)
+
+### ⭐ Customer Reviews
+![Reviews](screenshots/Reviews.png)
+
+### 🖼️ Gallery
+![Gallery](screenshots/Gallery.png)
+
+### 📞 Contact Us
+![Contact Us](screenshots/ContactUs.png)
 
 ---
 
