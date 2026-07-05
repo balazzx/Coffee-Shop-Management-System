@@ -96,27 +96,27 @@ http://localhost:3000
 
 ### 🏠 Home Page
 
-![Home Page](screenshots/Home.png)
+![Home Page](Screenshots/Home.png)
 
 ### ℹ️ About Us
 
-![About Us](screenshots/AboutUs.png)
+![About Us](Screenshots/AboutUs.png)
 
 ### ☕ Menu
 
-![Menu](screenshots/Menu.png)
+![Menu](Screenshots/Menu.png)
 
 ### ⭐ Customer Reviews
 
-![Reviews](screenshots/Reviews.png)
+![Reviews](Screenshots/Reviews.png)
 
 ### 🖼️ Gallery
 
-![Gallery](screenshots/Gallery.png)
+![Gallery](Screenshots/Gallery.png)
 
 ### 📞 Contact Us
 
-![Contact Us](screenshots/ContactUs.png)
+![Contact Us](Screenshots/ContactUs.png)
 
 ---
 
